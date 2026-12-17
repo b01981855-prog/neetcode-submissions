@@ -1,5 +1,6 @@
 class Solution:
     def maxAscendingSum(self, nums: List[int]) -> int:
+        # Complexity O(n^3)
         res = []
 
         for i in range(len(nums)):
