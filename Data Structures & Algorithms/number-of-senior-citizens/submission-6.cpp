@@ -12,7 +12,6 @@ public:
                 
             if (age > 60) {
                 amount++;
-                index = 0;
             }
         }
     return amount;
