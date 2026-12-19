@@ -1,6 +1,8 @@
 class Solution {
 public:
     int countSeniors(vector<string>& details) {
+        // Solution with unecessary while loop
+        // Complexity O(n)
         int amount = 0;
 
         for (int i = 0; i < size(details); i++) {
