@@ -3,10 +3,8 @@ class Solution:
         amount = 0
                 
         for i in range(len(details)):
-            index = len(details[i]) - 1
-  
-            right = details[i][index]
-            left = details[i][index]
+            right = details[i][12]
+            left = details[i][11]
 
             age = left + right
             if int(age) > 60:
