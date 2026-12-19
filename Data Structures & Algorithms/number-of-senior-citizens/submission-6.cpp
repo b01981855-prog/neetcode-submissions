@@ -4,7 +4,7 @@ public:
         int amount = 0;
 
         for (int i = 0; i < size(details); i++) {
-            int index = size(details[i]) - 1;
+            
             char right = details[i][12];
             char left = details[i][11];
 
@@ -14,8 +14,7 @@ public:
                 amount++;
                 index = 0;
             }
-            else index--;
-            }
-            return amount;
         }
+    return amount;
+    }
 };
