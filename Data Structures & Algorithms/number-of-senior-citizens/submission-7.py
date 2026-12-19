@@ -9,7 +9,5 @@ class Solution:
 
             age = left + right
             if int(age) > 60:
-                amount += 1
-                index = 0
-                       
+                amount += 1                       
         return amount
